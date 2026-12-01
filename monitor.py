@@ -1,19 +1,42 @@
-import json, urllib.request, datetime, re, pathlib
+import json, urllib.request, urllib.parse, datetime, re, pathlib, concurrent.futures
 today=datetime.date.today()
 p=pathlib.Path('report.json')
 old=json.loads(p.read_text()) if p.exists() else {'items':[]}
 items={x['url']:x for x in old['items']}
+errors=[]
 def get(url):
-    with urllib.request.urlopen(url,timeout=45) as r: return json.load(r)
-for year in {today.year,(today-datetime.timedelta(days=90)).year}:
-    data=get(f'https://api.sejm.gov.pl/eli/acts/DU/{year}')
-    for x in data.get('items',[]):
+    req=urllib.request.Request(url,headers={'User-Agent':'MarketRadarPL/3.1','Accept':'application/json'})
+    with urllib.request.urlopen(req,timeout=30) as r: return json.load(r)
+def relevant(t):
+    return bool(re.search(r'akcyz|tytoni|nikotyn|papieros|alkohol|trzeźwoś|wyrobów nowatorskich|banderol',t,re.I)) and not (re.search(r'paliw|energii elektrycznej|samochod|olejów napędowych',t,re.I) and not re.search(r'tytoni|alkohol|nikotyn|papieros',t,re.I))
+def category(t):
+    t=t.lower()
+    return 'Saszetki' if 'saszet' in t else 'Vaping' if 'elektroniczn' in t else 'Alkohol' if re.search('alkohol|trzeźwoś',t) else 'Tobacco' if re.search('tytoni|nikotyn|papieros',t) else 'Akcyza'
+def act(year,x):
+    title=x.get('title','')
+    url=f"https://eli.gov.pl/eli/DU/{year}/{x['pos']}/ogl"
+    try: detail=get(f"https://api.sejm.gov.pl/eli/acts/DU/{year}/{x['pos']}")
+    except Exception: detail={}
+    return {'category':category(title),'date':x.get('announcementDate') or x.get('promulgation') or '', 'title':title,'summary':'Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.','effective':detail.get('entryIntoForce') or x.get('entryIntoForce') or 'do weryfikacji','url':url,'kind':'act','legal_status':detail.get('status') or x.get('status') or 'do weryfikacji'}
+jobs=[]
+for year in {today.year,(today-datetime.timedelta(days=365)).year}:
+    try:
+        for x in get(f'https://api.sejm.gov.pl/eli/acts/DU/{year}').get('items',[]):
+            if relevant(x.get('title','')): jobs.append((year,x))
+    except Exception as e: errors.append('ELI '+str(year)+': '+str(e))
+with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+    for x in pool.map(lambda z:act(*z),jobs): items[x['url']]=x
+try:
+    terms=get('https://api.sejm.gov.pl/sejm/term')
+    term=max(x['num'] for x in terms)
+    prints=get(f'https://api.sejm.gov.pl/sejm/term{term}/prints')
+    for x in prints:
         title=x.get('title','')
-        t=title.lower()
-        if not re.search(r'akcyz|tytoni|nikotyn|papieros|alkohol|trzeźwoś|wyrobów nowatorskich',t): continue
-        date=x.get('announcementDate') or x.get('promulgation') or ''
-        if date and date[:10] < (today-datetime.timedelta(days=365)).isoformat(): continue
-        category='Saszetki' if 'saszet' in t else 'Vaping' if 'elektroniczn' in t else 'Alkohol' if re.search('alkohol|trzeźwoś',t) else 'Tobacco' if re.search('tytoni|nikotyn|papieros',t) else 'Wszystkie'
-        url='https://eli.gov.pl/eli/DU/'+str(year)+'/'+str(x['pos'])+'/ogl'
-        items[url]={'category':category,'date':date,'title':title,'summary':'Akt opublikowany w Dzienniku Ustaw. Zakres zmian i przepisy przejściowe wymagają analizy pełnego tekstu.','effective':x.get('entryIntoForce') or 'sprawdź treść aktu','url':url}
-p.write_text(json.dumps({'updated':datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='minutes'),'items':sorted(items.values(),key=lambda x:x['date'],reverse=True)},ensure_ascii=False,indent=2))
+        date=x.get('deliveryDate') or ''
+        if not relevant(title) or (date and date[:10]<(today-datetime.timedelta(days=365)).isoformat()): continue
+        url=f"https://api.sejm.gov.pl/sejm/term{term}/prints/{x['number']}"
+        items[url]={'category':category(title),'date':date,'title':title,'summary':'Druk sejmowy. Aktualny etap i wynik procesu wymagają sprawdzenia.','effective':'nie ustalono','url':url,'kind':'project','legal_status':'druk sejmowy'}
+except Exception as e: errors.append('Sejm: '+str(e))
+items={k:v for k,v in items.items() if relevant(v['title'])}
+p.write_text(json.dumps({'updated':datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='minutes'),'errors':errors,'items':sorted(items.values(),key=lambda x:x.get('date') or '',reverse=True)},ensure_ascii=False,indent=2))
+if errors: print('Source warnings:',errors)
