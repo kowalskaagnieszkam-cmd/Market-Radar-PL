@@ -1,1 +1,3 @@
-# Market-Radar-PL
+# Market Radar PL
+
+Publiczny dashboard monitoringu prawnego. Raport generują ELI i Sejm, bez płatnych API. Odśwież pobiera istniejący raport, nie uruchamia workflow. Wpisy są sygnałami do analizy, a nie opinią prawną. Kalendarz pokazuje ogólne daty aktów. Kalkulator przyjmuje zweryfikowane stawki użytkownika; nie zawiera automatycznie ustalonych stawek ani terminów banderol. Rynek nie posiada zweryfikowanego automatycznego źródła cen. Nie wprowadzaj danych poufnych. GitHub Pages korzysta z raportu statycznego i bieżącego pliku repozytorium (raw), wybierając najnowszy poprawny raport. Aktualizacja jest planowana o 05:15 UTC; GitHub może opóźniać uruchomienia.
