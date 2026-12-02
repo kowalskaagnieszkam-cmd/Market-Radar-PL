@@ -2,7 +2,7 @@ name: Market Radar daily
 on:
   workflow_dispatch:
   schedule:
-    - cron: '15 4,12 * * *'
+    - cron: '17 */3 * * *'
   push:
     branches: [main]
     paths: ['monitor.py', '.github/workflows/monitor.yml']

@@ -58,8 +58,35 @@ function verifiedEvents(){
  for(let [d,title,t] of dates){let left=Math.ceil((Date.parse(d)-Date.parse(today()))/86400000),row=el('div',null,'date-card'),chip=el('div',null,'date-chip'),copy=el('div',null,'date-copy');chip.append(el('strong',d.slice(8,10)+'.'+d.slice(5,7)),el('span',d.slice(0,4)));copy.append(el('strong',title),el('p',t),el('span',left>=0?'Pozostało '+left+' dni':'Termin minął','deadline-count'));row.append(chip,copy);p.append(row)}
  p.append(link('Sprawdź podstawę prawną','https://eli.gov.pl/eli/DU/2026/1398/ogl'));let details=el('details',null,'article-detail');details.append(el('summary','Rekomendowane działanie biznesowe'),el('p','Sprawdzić klasyfikację produktów u dostawcy, warunki legalizacji i harmonogram zapasów. To rekomendacja, nie interpretacja indywidualna.'));p.append(details)
 }
-async function load(){ $('refresh').disabled=true;let candidates=[];for(let u of ['https://raw.githubusercontent.com/kowalskaagnieszkam-cmd/Market-Radar-PL/main/report.json','report.json'])try{let r=await fetch(u+'?v='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(10000)});if(!r.ok)throw Error();let j=await r.json();normalize(j);candidates.push(j)}catch{}if(candidates.length){let j=candidates.sort((a,b)=>Date.parse(b.updated)-Date.parse(a.updated))[0];if(!report||Date.parse(j.updated)>=Date.parse(report.updated)){report=j;data=normalize(j)}try{localStorage.setItem('radar:last',JSON.stringify(report))}catch{} }else if(!report){try{report=JSON.parse(localStorage.getItem('radar:last'));data=normalize(report)}catch{report=null}}
-$('updated').textContent=report?new Date(report.updated).toLocaleString('pl-PL',{timeZone:'Europe/Warsaw'}):'Raport niedostępny';$('notice').textContent=(candidates.length?'Pobrano ostatni wygenerowany raport.':'Brak połączenia; '+(report?'wyświetlam zachowany raport.':'brak zapisanego raportu.'))+' Odświeżanie nie uruchamia skryptu.'+(report?.errors?.length?' Ostrzeżenia: '+report.errors.join(' • '):'')+(report&&Date.now()-Date.parse(report.updated)>86400000?' Raport starszy niż 24 godziny.':'');$('notice').classList.toggle('warning',!candidates.length||!!report?.errors?.length||!!(report&&Date.now()-Date.parse(report.updated)>86400000));$('refresh').disabled=false;render()}
+const AUTO_REFRESH_MS=5*60*1000;
+let loading=false,lastCheck=0;
+function refreshStatus(candidates){
+ const stale=report&&Date.now()-Date.parse(report.updated)>4*60*60*1000;
+ $('updated').textContent=report?new Date(report.updated).toLocaleString('pl-PL',{timeZone:'Europe/Warsaw'}):'Raport niedostępny';
+ const checked=new Date(lastCheck).toLocaleTimeString('pl-PL',{timeZone:'Europe/Warsaw',hour:'2-digit',minute:'2-digit'});
+ $('notice').textContent=(candidates.length?'Sprawdzono o '+checked+'. Automatyczna kontrola co 5 minut.':'Nie udało się sprawdzić raportu o '+checked+'. '+(report?'Wyświetlany jest zapisany raport.':'Brak zapisanego raportu.'))+(report?.errors?.length?' Ostrzeżenia: '+report.errors.join(' • '):'')+(stale?' Dane mają ponad 4 godziny — oczekiwanie na aktualizację źródeł.':'');
+ $('notice').classList.toggle('warning',!candidates.length||!!report?.errors?.length||!!stale);
+}
+async function load(){
+ if(loading)return;loading=true;lastCheck=Date.now();$('refresh').disabled=true;
+ const previous=report?.updated;
+ try{
+  const urls=['https://raw.githubusercontent.com/kowalskaagnieszkam-cmd/Market-Radar-PL/main/report.json','report.json'];
+  const candidates=(await Promise.all(urls.map(async u=>{try{let r=await fetch(u+'?v='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(10000)});if(!r.ok)throw Error();let j=await r.json();normalize(j);return j}catch{return null}}))).filter(Boolean);
+  if(candidates.length){
+   const j=candidates.sort((a,b)=>Date.parse(b.updated)-Date.parse(a.updated))[0];
+   if(!report||Date.parse(j.updated)>Date.parse(report.updated)){report=j;data=normalize(j)}
+   try{localStorage.setItem('radar:last',JSON.stringify(report))}catch{}
+  }else if(!report){try{let saved=JSON.parse(localStorage.getItem('radar:last'));data=normalize(saved);report=saved}catch{report=null}}
+  refreshStatus(candidates);
+  if(previous!==report?.updated||!report){
+   const calcValues=['old','new','qty'].map(k=>$(k)?.value);
+   render();
+   ['old','new','qty'].forEach((k,i)=>{if($(k)&&calcValues[i]!=null)$(k).value=calcValues[i]});
+  }
+ }finally{loading=false;$('refresh').disabled=false}
+}
+function checkWhenVisible(){if(!document.hidden&&Date.now()-lastCheck>=30*1000)load()}
 function csvCell(v){let s=String(v??'');if(/^[\s]*[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'}
 $('export').onclick=()=>{let fields=['title','category','date','kind','effective','legal_status','summary','url','last_verified'];let csv='\ufeff'+fields.join(';')+'\r\n'+visible.map(x=>fields.map(k=>csvCell(x[k])).join(';')).join('\r\n');let u=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'})),a=el('a');a.href=u;a.download='market-radar-'+today()+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};
 const groups=[['Przegląd',['Dashboard','Kalendarz']],['Kategorie',['Tobacco','Vaping','Saszetki','Alkohol']],['Regulacje',['Legislacja','Akcyza','Stara akcyza','Granice']],['Informacje',['Rynek','Archiwum','Źródła']]];
@@ -69,4 +96,4 @@ for(let c of categories){let o=el('option',displayNames[c]||c);o.value=c;$('cat'
 for(let [group,names] of groups){let g=el('div',null,'nav-group');g.append(el('div',group,'nav-label'));for(let t of names){let b=el('button');b.dataset.tab=t;b.append(icon(t),el('span',displayNames[t]||t));b.onclick=()=>{tab=t;render();window.scrollTo({top:0,behavior:'auto'})};g.append(b)}$('nav').append(g)}
 for(let k of ['q','cat','kind','from','to','sort'])$(k).addEventListener('input',render);
 $('clear').onclick=()=>{for(let k of ['q','cat','kind','from','to'])$(k).value='';$('sort').value='desc';render()};
-$('refresh').onclick=load;render();load();
+$('refresh').onclick=load;render();load();setInterval(checkWhenVisible,AUTO_REFRESH_MS);document.addEventListener('visibilitychange',checkWhenVisible);window.addEventListener('focus',checkWhenVisible);window.addEventListener('online',checkWhenVisible);
