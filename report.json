@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-02T07:33+00:00",
+  "updated": "2026-12-02T08:42+00:00",
   "errors": [],
   "items": [
+    {
+      "category": "Akcyza",
+      "date": "2026-11-23",
+      "title": "Ustawa z dnia 22 października 2026 r. o zmianie ustawy o podatku akcyzowym oraz ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "2027-01-01",
+      "url": "https://eli.gov.pl/eli/DU/2026/1540/ogl",
+      "kind": "act",
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
+    },
     {
       "category": "Alkohol",
       "date": "2026-11-18",
@@ -10,7 +21,8 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/3391",
       "kind": "project",
-      "legal_status": "druk sejmowy"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Alkohol",
@@ -20,17 +32,19 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/3339",
       "kind": "project",
-      "legal_status": "druk sejmowy"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
-      "date": "2026-10-22",
-      "title": "Ustawa z dnia 22 października 2026 r. o zmianie ustawy o podatku akcyzowym oraz ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych",
+      "date": "2026-10-23",
+      "title": "Ustawa z dnia 18 września 2026 r. o zmianie ustawy o podatku akcyzowym",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "2027-01-01",
-      "url": "https://eli.gov.pl/eli/DU/2026/1540/ogl",
+      "effective": "2026-11-07",
+      "url": "https://eli.gov.pl/eli/DU/2026/1398/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
@@ -40,7 +54,8 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/3250-A",
       "kind": "project",
-      "legal_status": "druk sejmowy"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
@@ -50,7 +65,8 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/3250",
       "kind": "project",
-      "legal_status": "druk sejmowy"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
@@ -60,17 +76,19 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/3136",
       "kind": "project",
-      "legal_status": "druk sejmowy"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
       "date": "2026-09-18",
-      "title": "Ustawa z dnia 18 września 2026 r. o zmianie ustawy o podatku akcyzowym",
+      "title": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 września 2026 r. zmieniające rozporządzenie w sprawie wzorów deklaracji podatkowych w sprawie podatku akcyzowego oraz deklaracji w sprawie przedpłaty podatku akcyzowego",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "2026-11-07",
-      "url": "https://eli.gov.pl/eli/DU/2026/1398/ogl",
+      "effective": "2026-10-01",
+      "url": "https://eli.gov.pl/eli/DU/2026/1224/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Alkohol",
@@ -80,17 +98,19 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/2856-A",
       "kind": "project",
-      "legal_status": "druk sejmowy"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
     },
     {
-      "category": "Akcyza",
-      "date": "2026-09-10",
-      "title": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 września 2026 r. zmieniające rozporządzenie w sprawie wzorów deklaracji podatkowych w sprawie podatku akcyzowego oraz deklaracji w sprawie przedpłaty podatku akcyzowego",
+      "category": "Tobacco",
+      "date": "2026-09-16",
+      "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o ochronie zdrowia przed następstwami używania tytoniu i wyrobów tytoniowych",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "2026-10-01",
-      "url": "https://eli.gov.pl/eli/DU/2026/1224/ogl",
+      "effective": "do weryfikacji",
+      "url": "https://eli.gov.pl/eli/DU/2026/1214/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
@@ -100,17 +120,8 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/3065",
       "kind": "project",
-      "legal_status": "druk sejmowy"
-    },
-    {
-      "category": "Tobacco",
-      "date": "2026-09-01",
-      "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o ochronie zdrowia przed następstwami używania tytoniu i wyrobów tytoniowych",
-      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "do weryfikacji",
-      "url": "https://eli.gov.pl/eli/DU/2026/1214/ogl",
-      "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Alkohol",
@@ -120,7 +131,8 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/2856",
       "kind": "project",
-      "legal_status": "druk sejmowy"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
@@ -130,67 +142,85 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/2839",
       "kind": "project",
-      "legal_status": "druk sejmowy"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
-      "date": "2026-07-03",
+      "date": "2026-07-10",
       "title": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 lipca 2026 r. zmieniające rozporządzenie w sprawie oznaczania wyrobów akcyzowych znakami akcyzy",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "2026-07-25",
       "url": "https://eli.gov.pl/eli/DU/2026/928/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
-      "date": "2026-06-15",
+      "date": "2026-07-03",
       "title": "Obwieszczenie Ministra Finansów i Gospodarki z dnia 15 czerwca 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów w sprawie zezwoleń na wykonywanie działalności w zakresie podatku akcyzowego",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "do weryfikacji",
       "url": "https://eli.gov.pl/eli/DU/2026/898/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Alkohol",
-      "date": "2026-06-02",
+      "date": "2026-06-09",
       "title": "Rozporządzenie Ministra Zdrowia z dnia 2 czerwca 2026 r. w sprawie kursu reedukacyjnego w zakresie problematyki przeciwalkoholowej i przeciwdziałania narkomanii oraz szczegółowych warunków i trybu kierowania na badania lekarskie lub badania psychologiczne w zakresie psychologii transportu",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "2026-06-24",
       "url": "https://eli.gov.pl/eli/DU/2026/747/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
-      "date": "2026-05-22",
-      "title": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 22 maja 2026 r. zmieniające rozporządzenie w sprawie właściwości urzędów skarbowych i izb administracji skarbowej w zakresie akcyzy",
-      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "2026-07-01",
-      "url": "https://eli.gov.pl/eli/DU/2026/691/ogl",
-      "kind": "act",
-      "legal_status": "obowiązujący"
-    },
-    {
-      "category": "Akcyza",
-      "date": "2026-05-21",
+      "date": "2026-06-03",
       "title": "Obwieszczenie Ministra Finansów i Gospodarki z dnia 21 maja 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów w sprawie norm dopuszczalnych ubytków niektórych wyrobów akcyzowych",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "do weryfikacji",
       "url": "https://eli.gov.pl/eli/DU/2026/728/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
-      "date": "2026-05-21",
+      "date": "2026-05-27",
+      "title": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 22 maja 2026 r. zmieniające rozporządzenie w sprawie właściwości urzędów skarbowych i izb administracji skarbowej w zakresie akcyzy",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "2026-07-01",
+      "url": "https://eli.gov.pl/eli/DU/2026/691/ogl",
+      "kind": "act",
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "category": "Akcyza",
+      "date": "2026-05-26",
       "title": "Obwieszczenie Ministra Finansów i Gospodarki z dnia 21 maja 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów w sprawie szczegółowego zakresu danych, które powinny być zawarte w dokumentach związanych z rejestracją w zakresie podatku akcyzowego",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "do weryfikacji",
       "url": "https://eli.gov.pl/eli/DU/2026/688/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "category": "Akcyza",
+      "date": "2026-05-15",
+      "title": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 maja 2026 r. zmieniające rozporządzenie w sprawie warunków stosowania niektórych zwolnień od podatku akcyzowego",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "2026-05-30",
+      "url": "https://eli.gov.pl/eli/DU/2026/648/ogl",
+      "kind": "act",
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
@@ -200,17 +230,8 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/2479-A",
       "kind": "project",
-      "legal_status": "druk sejmowy"
-    },
-    {
-      "category": "Akcyza",
-      "date": "2026-05-12",
-      "title": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 maja 2026 r. zmieniające rozporządzenie w sprawie warunków stosowania niektórych zwolnień od podatku akcyzowego",
-      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "2026-05-30",
-      "url": "https://eli.gov.pl/eli/DU/2026/648/ogl",
-      "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
@@ -220,7 +241,8 @@
       "effective": "2026-05-06",
       "url": "https://eli.gov.pl/eli/DU/2026/609/ogl",
       "kind": "act",
-      "legal_status": "akt jednorazowy"
+      "legal_status": "akt jednorazowy",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
@@ -230,7 +252,41 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/2479",
       "kind": "project",
-      "legal_status": "druk sejmowy"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "category": "Akcyza",
+      "date": "2026-04-23",
+      "title": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 kwietnia 2026 r. zmieniające rozporządzenie w sprawie zwolnień od podatku akcyzowego",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "2026-04-24",
+      "url": "https://eli.gov.pl/eli/DU/2026/559/ogl",
+      "kind": "act",
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "category": "Akcyza",
+      "date": "2026-04-22",
+      "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 kwietnia 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o zwrocie podatku akcyzowego zawartego w cenie oleju napędowego wykorzystywanego do produkcji rolnej",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "do weryfikacji",
+      "url": "https://eli.gov.pl/eli/DU/2026/546/ogl",
+      "kind": "act",
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "category": "Alkohol",
+      "date": "2026-04-22",
+      "title": "Obwieszczenie Ministra Finansów i Gospodarki z dnia 15 kwietnia 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów w sprawie środków skażających alkohol etylowy",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "do weryfikacji",
+      "url": "https://eli.gov.pl/eli/DU/2026/545/ogl",
+      "kind": "act",
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
@@ -240,47 +296,19 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/2457",
       "kind": "project",
-      "legal_status": "druk sejmowy"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
-      "date": "2026-04-20",
-      "title": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 kwietnia 2026 r. zmieniające rozporządzenie w sprawie zwolnień od podatku akcyzowego",
-      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "2026-04-24",
-      "url": "https://eli.gov.pl/eli/DU/2026/559/ogl",
-      "kind": "act",
-      "legal_status": "obowiązujący"
-    },
-    {
-      "category": "Akcyza",
-      "date": "2026-04-17",
-      "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 kwietnia 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o zwrocie podatku akcyzowego zawartego w cenie oleju napędowego wykorzystywanego do produkcji rolnej",
-      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "do weryfikacji",
-      "url": "https://eli.gov.pl/eli/DU/2026/546/ogl",
-      "kind": "act",
-      "legal_status": "obowiązujący"
-    },
-    {
-      "category": "Alkohol",
-      "date": "2026-04-15",
-      "title": "Obwieszczenie Ministra Finansów i Gospodarki z dnia 15 kwietnia 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów w sprawie środków skażających alkohol etylowy",
-      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "do weryfikacji",
-      "url": "https://eli.gov.pl/eli/DU/2026/545/ogl",
-      "kind": "act",
-      "legal_status": "obowiązujący"
-    },
-    {
-      "category": "Akcyza",
-      "date": "2026-03-27",
+      "date": "2026-03-28",
       "title": "Ustawa z dnia 27 marca 2026 r. o zmianie ustawy o podatku akcyzowym",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "2026-03-29",
       "url": "https://eli.gov.pl/eli/DU/2026/414/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
@@ -290,7 +318,19 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/2396",
       "kind": "project",
-      "legal_status": "druk sejmowy"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "category": "Akcyza",
+      "date": "2026-03-27",
+      "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 12 marca 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o podatku akcyzowym",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "do weryfikacji",
+      "url": "https://eli.gov.pl/eli/DU/2026/412/ogl",
+      "kind": "act",
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
@@ -300,7 +340,8 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/2390",
       "kind": "project",
-      "legal_status": "druk sejmowy"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
@@ -310,7 +351,8 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/2392",
       "kind": "project",
-      "legal_status": "druk sejmowy"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Tobacco",
@@ -320,7 +362,8 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/2362",
       "kind": "project",
-      "legal_status": "druk sejmowy"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Alkohol",
@@ -330,17 +373,8 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/2358",
       "kind": "project",
-      "legal_status": "druk sejmowy"
-    },
-    {
-      "category": "Akcyza",
-      "date": "2026-03-12",
-      "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 12 marca 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o podatku akcyzowym",
-      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "do weryfikacji",
-      "url": "https://eli.gov.pl/eli/DU/2026/412/ogl",
-      "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
@@ -350,47 +384,63 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/2123",
       "kind": "project",
-      "legal_status": "druk sejmowy"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
-      "date": "2025-12-29",
-      "title": "Rozporządzenie Rady Ministrów z dnia 29 grudnia 2025 r. w sprawie stawki zwrotu podatku akcyzowego zawartego w cenie oleju napędowego wykorzystywanego do produkcji rolnej na 1 litr oleju w 2026 r.",
-      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "2025-12-31",
-      "url": "https://eli.gov.pl/eli/DU/2025/1875/ogl",
-      "kind": "act",
-      "legal_status": "akt jednorazowy"
-    },
-    {
-      "category": "Akcyza",
-      "date": "2025-12-23",
+      "date": "2026-01-07",
       "title": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 grudnia 2025 r. zmieniające rozporządzenie w sprawie oznaczania wyrobów akcyzowych znakami akcyzy",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "2026-01-22",
       "url": "https://eli.gov.pl/eli/DU/2026/14/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Alkohol",
-      "date": "2025-12-19",
+      "date": "2025-12-31",
       "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 grudnia 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o wyrobie alkoholu etylowego oraz wytwarzaniu wyrobów tytoniowych",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "do weryfikacji",
       "url": "https://eli.gov.pl/eli/DU/2025/1893/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
-      "date": "2025-12-04",
+      "date": "2025-12-30",
+      "title": "Rozporządzenie Rady Ministrów z dnia 29 grudnia 2025 r. w sprawie stawki zwrotu podatku akcyzowego zawartego w cenie oleju napędowego wykorzystywanego do produkcji rolnej na 1 litr oleju w 2026 r.",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "2025-12-31",
+      "url": "https://eli.gov.pl/eli/DU/2025/1875/ogl",
+      "kind": "act",
+      "legal_status": "akt jednorazowy",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "category": "Akcyza",
+      "date": "2025-12-30",
       "title": "Ustawa z dnia 4 grudnia 2025 r. o zmianie ustawy o dokumentach publicznych oraz ustawy o podatku akcyzowym",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "2025-12-31",
       "url": "https://eli.gov.pl/eli/DU/2025/1881/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "category": "Akcyza",
+      "date": "2025-12-18",
+      "title": "Ustawa z dnia 21 listopada 2025 r. o zmianie ustawy o podatku akcyzowym",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "2026-01-01",
+      "url": "https://eli.gov.pl/eli/DU/2025/1813/ogl",
+      "kind": "act",
+      "legal_status": "akt objęty tekstem jednolitym",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
@@ -400,7 +450,8 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/2024-A",
       "kind": "project",
-      "legal_status": "druk sejmowy"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
@@ -410,207 +461,217 @@
       "effective": "nie ustalono",
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/2024",
       "kind": "project",
-      "legal_status": "druk sejmowy"
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
-      "date": "2025-11-21",
-      "title": "Ustawa z dnia 21 listopada 2025 r. o zmianie ustawy o podatku akcyzowym",
-      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "2026-01-01",
-      "url": "https://eli.gov.pl/eli/DU/2025/1813/ogl",
-      "kind": "act",
-      "legal_status": "akt objęty tekstem jednolitym"
-    },
-    {
-      "category": "Akcyza",
-      "date": "2025-09-12",
+      "date": "2025-10-20",
       "title": "Ustawa z dnia 12 września 2025 r. o zmianie ustawy o zwrocie podatku akcyzowego zawartego w cenie oleju napędowego wykorzystywanego do produkcji rolnej",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "2025-11-04",
       "url": "https://eli.gov.pl/eli/DU/2025/1415/ogl",
       "kind": "act",
-      "legal_status": "akt objęty tekstem jednolitym"
+      "legal_status": "akt objęty tekstem jednolitym",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Alkohol",
-      "date": "2025-08-18",
+      "date": "2025-08-20",
       "title": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 18 sierpnia 2025 r. zmieniające rozporządzenie w sprawie środków skażających alkohol etylowy",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "2026-02-21",
       "url": "https://eli.gov.pl/eli/DU/2025/1148/ogl",
       "kind": "act",
-      "legal_status": "akt objęty tekstem jednolitym"
+      "legal_status": "akt objęty tekstem jednolitym",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
-      "date": "2025-06-26",
+      "date": "2025-06-30",
       "title": "Rozporządzenie Ministra Finansów z dnia 26 czerwca 2025 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu danych, które powinny być zawarte w dokumentach związanych z rejestracją w zakresie podatku akcyzowego",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "2025-07-01",
       "url": "https://eli.gov.pl/eli/DU/2025/853/ogl",
       "kind": "act",
-      "legal_status": "akt objęty tekstem jednolitym"
+      "legal_status": "akt objęty tekstem jednolitym",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
-      "date": "2025-06-25",
+      "date": "2025-06-30",
       "title": "Rozporządzenie Ministra Finansów z dnia 25 czerwca 2025 r. w sprawie zwolnień od podatku akcyzowego",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "2025-07-01",
       "url": "https://eli.gov.pl/eli/DU/2025/851/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
-      "date": "2025-06-17",
+      "date": "2025-06-24",
       "title": "Rozporządzenie Ministra Finansów z dnia 17 czerwca 2025 r. w sprawie wzoru deklaracji uproszczonej w sprawie podatku akcyzowego od nabycia wewnątrzwspólnotowego wyrobów akcyzowych objętych stawką podatku akcyzowego inną niż stawka zerowa",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "2025-07-01",
       "url": "https://eli.gov.pl/eli/DU/2025/822/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
-    },
-    {
-      "category": "Akcyza",
-      "date": "2025-05-27",
-      "title": "Rozporządzenie Ministra Finansów z dnia 27 maja 2025 r. zmieniające rozporządzenie w sprawie wzorów deklaracji podatkowych w sprawie podatku akcyzowego oraz deklaracji w sprawie przedpłaty podatku akcyzowego",
-      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "2025-07-01",
-      "url": "https://eli.gov.pl/eli/DU/2025/698/ogl",
-      "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Tobacco",
-      "date": "2025-05-21",
+      "date": "2025-06-20",
       "title": "Ustawa z dnia 21 maja 2025 r. o zmianie ustawy o ochronie zdrowia przed następstwami używania tytoniu i wyrobów tytoniowych",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "2025-07-05",
       "url": "https://eli.gov.pl/eli/DU/2025/799/ogl",
       "kind": "act",
-      "legal_status": "akt objęty tekstem jednolitym"
+      "legal_status": "akt objęty tekstem jednolitym",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
-      "date": "2025-03-26",
-      "title": "Rozporządzenie Ministra Finansów z dnia 26 marca 2025 r. zmieniające rozporządzenie w sprawie oznaczania wyrobów akcyzowych znakami akcyzy",
+      "date": "2025-05-30",
+      "title": "Rozporządzenie Ministra Finansów z dnia 27 maja 2025 r. zmieniające rozporządzenie w sprawie wzorów deklaracji podatkowych w sprawie podatku akcyzowego oraz deklaracji w sprawie przedpłaty podatku akcyzowego",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "2025-04-01",
-      "url": "https://eli.gov.pl/eli/DU/2025/406/ogl",
+      "effective": "2025-07-01",
+      "url": "https://eli.gov.pl/eli/DU/2025/698/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
-    },
-    {
-      "category": "Akcyza",
-      "date": "2025-03-26",
-      "title": "Rozporządzenie Ministra Finansów z dnia 26 marca 2025 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu danych, które powinny być zawarte w dokumentach związanych z rejestracją w zakresie podatku akcyzowego",
-      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "2025-04-01",
-      "url": "https://eli.gov.pl/eli/DU/2025/404/ogl",
-      "kind": "act",
-      "legal_status": "akt objęty tekstem jednolitym"
-    },
-    {
-      "category": "Akcyza",
-      "date": "2025-03-21",
-      "title": "Rozporządzenie Ministra Finansów z dnia 21 marca 2025 r. zmieniające rozporządzenie w sprawie zezwoleń na wykonywanie działalności w zakresie podatku akcyzowego",
-      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "2025-04-01",
-      "url": "https://eli.gov.pl/eli/DU/2025/408/ogl",
-      "kind": "act",
-      "legal_status": "akt objęty tekstem jednolitym"
-    },
-    {
-      "category": "Akcyza",
-      "date": "2025-03-21",
-      "title": "Rozporządzenie Ministra Finansów z dnia 21 marca 2025 r. zmieniające rozporządzenie w sprawie norm dopuszczalnych ubytków niektórych wyrobów akcyzowych",
-      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "2025-04-01",
-      "url": "https://eli.gov.pl/eli/DU/2025/386/ogl",
-      "kind": "act",
-      "legal_status": "akt objęty tekstem jednolitym"
-    },
-    {
-      "category": "Alkohol",
-      "date": "2025-02-28",
-      "title": "Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 28 lutego 2025 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rolnictwa i Rozwoju Wsi w sprawie środków dopuszczonych do skażania alkoholu etylowego",
-      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "do weryfikacji",
-      "url": "https://eli.gov.pl/eli/DU/2025/279/ogl",
-      "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Tobacco",
-      "date": "2025-02-21",
+      "date": "2025-04-02",
       "title": "Ustawa z dnia 21 lutego 2025 r. o zmianie ustawy o ochronie zdrowia przed następstwami używania tytoniu i wyrobów tytoniowych",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "2025-04-17",
       "url": "https://eli.gov.pl/eli/DU/2025/427/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
-      "date": "2025-02-21",
-      "title": "Rozporządzenie Ministra Finansów z dnia 21 lutego 2025 r. zmieniające rozporządzenie w sprawie oznaczania wyrobów akcyzowych znakami akcyzy",
+      "date": "2025-03-28",
+      "title": "Rozporządzenie Ministra Finansów z dnia 26 marca 2025 r. zmieniające rozporządzenie w sprawie oznaczania wyrobów akcyzowych znakami akcyzy",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "2025-03-01",
-      "url": "https://eli.gov.pl/eli/DU/2025/239/ogl",
+      "effective": "2025-04-01",
+      "url": "https://eli.gov.pl/eli/DU/2025/406/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
-      "date": "2025-02-20",
+      "date": "2025-03-28",
+      "title": "Rozporządzenie Ministra Finansów z dnia 26 marca 2025 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu danych, które powinny być zawarte w dokumentach związanych z rejestracją w zakresie podatku akcyzowego",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "2025-04-01",
+      "url": "https://eli.gov.pl/eli/DU/2025/404/ogl",
+      "kind": "act",
+      "legal_status": "akt objęty tekstem jednolitym",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "category": "Akcyza",
+      "date": "2025-03-28",
+      "title": "Rozporządzenie Ministra Finansów z dnia 21 marca 2025 r. zmieniające rozporządzenie w sprawie zezwoleń na wykonywanie działalności w zakresie podatku akcyzowego",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "2025-04-01",
+      "url": "https://eli.gov.pl/eli/DU/2025/408/ogl",
+      "kind": "act",
+      "legal_status": "akt objęty tekstem jednolitym",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "category": "Akcyza",
+      "date": "2025-03-26",
+      "title": "Rozporządzenie Ministra Finansów z dnia 21 marca 2025 r. zmieniające rozporządzenie w sprawie norm dopuszczalnych ubytków niektórych wyrobów akcyzowych",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "2025-04-01",
+      "url": "https://eli.gov.pl/eli/DU/2025/386/ogl",
+      "kind": "act",
+      "legal_status": "akt objęty tekstem jednolitym",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "category": "Akcyza",
+      "date": "2025-03-18",
       "title": "Ustawa z dnia 20 lutego 2025 r. o zmianie ustawy o podatku akcyzowym, ustawy o zdrowiu publicznym oraz niektórych innych ustaw",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "2025-04-01",
       "url": "https://eli.gov.pl/eli/DU/2025/340/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Alkohol",
-      "date": "2025-02-19",
+      "date": "2025-03-07",
+      "title": "Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 28 lutego 2025 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rolnictwa i Rozwoju Wsi w sprawie środków dopuszczonych do skażania alkoholu etylowego",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "do weryfikacji",
+      "url": "https://eli.gov.pl/eli/DU/2025/279/ogl",
+      "kind": "act",
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "category": "Akcyza",
+      "date": "2025-02-27",
+      "title": "Rozporządzenie Ministra Finansów z dnia 21 lutego 2025 r. zmieniające rozporządzenie w sprawie oznaczania wyrobów akcyzowych znakami akcyzy",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "2025-03-01",
+      "url": "https://eli.gov.pl/eli/DU/2025/239/ogl",
+      "kind": "act",
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "category": "Alkohol",
+      "date": "2025-02-27",
       "title": "Obwieszczenie Ministra Sprawiedliwości z dnia 19 lutego 2025 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Sprawiedliwości w sprawie badań funkcjonariuszy Służby Więziennej na zawartość w organizmie alkoholu lub obecność podobnie działającego środka",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "do weryfikacji",
       "url": "https://eli.gov.pl/eli/DU/2025/246/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
-    },
-    {
-      "category": "Alkohol",
-      "date": "2025-02-15",
-      "title": "Rozporządzenie Ministra Finansów z dnia 15 lutego 2025 r. zmieniające rozporządzenie w sprawie środków skażających alkohol etylowy",
-      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "2025-02-22",
-      "url": "https://eli.gov.pl/eli/DU/2025/218/ogl",
-      "kind": "act",
-      "legal_status": "akt objęty tekstem jednolitym"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
-      "date": "2025-01-24",
+      "date": "2025-02-24",
       "title": "Ustawa z dnia 24 stycznia 2025 r. o zmianie ustawy o podatku od towarów i usług, ustawy o podatku akcyzowym oraz niektórych innych ustaw",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "2025-04-01",
       "url": "https://eli.gov.pl/eli/DU/2025/222/ogl",
       "kind": "act",
-      "legal_status": "obowiązujący"
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "category": "Alkohol",
+      "date": "2025-02-21",
+      "title": "Rozporządzenie Ministra Finansów z dnia 15 lutego 2025 r. zmieniające rozporządzenie w sprawie środków skażających alkohol etylowy",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "2025-02-22",
+      "url": "https://eli.gov.pl/eli/DU/2025/218/ogl",
+      "kind": "act",
+      "legal_status": "akt objęty tekstem jednolitym",
+      "last_verified": "2026-12-02"
     },
     {
       "category": "Akcyza",
-      "date": "2024-12-23",
+      "date": "2025-01-30",
       "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 23 grudnia 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o podatku akcyzowym",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "do weryfikacji",
       "url": "https://eli.gov.pl/eli/DU/2025/126/ogl",
       "kind": "act",
-      "legal_status": "wygaśnięcie aktu"
+      "legal_status": "wygaśnięcie aktu",
+      "last_verified": "2026-12-02"
     }
   ]
 }
