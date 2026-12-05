@@ -1,9 +1,6 @@
 {
-  "updated": "2026-12-05T04:19+00:00",
-  "errors": [
-    "Sejm: The read operation timed out",
-    "Sejm procesy: The read operation timed out"
-  ],
+  "updated": "2026-12-05T07:27+00:00",
+  "errors": [],
   "items": [
     {
       "category": "Akcyza",
