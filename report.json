@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-07T07:50+00:00",
+  "updated": "2026-12-07T10:32+00:00",
   "errors": [],
   "items": [
+    {
+      "category": "Akcyza",
+      "date": "2026-12-04",
+      "title": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 26 listopada 2026 r. zmieniające rozporządzenie w sprawie zwolnień wyrobów akcyzowych z obowiązku oznaczania znakami akcyzy",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "2026-12-31",
+      "url": "https://eli.gov.pl/eli/DU/2026/1616/ogl",
+      "kind": "act",
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-07"
+    },
     {
       "category": "Akcyza",
       "date": "2026-11-23",
