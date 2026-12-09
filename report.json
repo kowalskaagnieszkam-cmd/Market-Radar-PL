@@ -1,10 +1,13 @@
 {
-  "updated": "2026-12-09T08:00+00:00",
+  "updated": "2026-12-09T10:58+00:00",
   "errors": [
-    "ELI 2025: Expecting value: line 1 column 1 (char 0)",
-    "ELI 2026: Expecting value: line 1 column 1 (char 0)",
-    "Sejm: Expecting value: line 1 column 1 (char 0)",
-    "Sejm procesy: name 'term' is not defined"
+    "ELI szczegóły https://eli.gov.pl/eli/DU/2025/1875/ogl: Remote end closed connection without response",
+    "ELI szczegóły https://eli.gov.pl/eli/DU/2026/747/ogl: Remote end closed connection without response",
+    "ELI szczegóły https://eli.gov.pl/eli/DU/2026/728/ogl: Remote end closed connection without response",
+    "ELI szczegóły https://eli.gov.pl/eli/DU/2026/691/ogl: Remote end closed connection without response",
+    "ELI szczegóły https://eli.gov.pl/eli/DU/2026/609/ogl: Remote end closed connection without response",
+    "Sejm: Remote end closed connection without response",
+    "Sejm procesy: Remote end closed connection without response"
   ],
   "items": [
     {
@@ -16,7 +19,7 @@
       "url": "https://eli.gov.pl/eli/DU/2026/1616/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -27,7 +30,7 @@
       "url": "https://eli.gov.pl/eli/DU/2026/1540/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Alkohol",
@@ -60,7 +63,7 @@
       "url": "https://eli.gov.pl/eli/DU/2026/1398/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -108,7 +111,7 @@
       "url": "https://eli.gov.pl/eli/DU/2026/1224/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Alkohol",
@@ -130,7 +133,7 @@
       "url": "https://eli.gov.pl/eli/DU/2026/1214/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -178,7 +181,7 @@
       "url": "https://eli.gov.pl/eli/DU/2026/928/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -189,7 +192,7 @@
       "url": "https://eli.gov.pl/eli/DU/2026/898/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Alkohol",
@@ -233,7 +236,7 @@
       "url": "https://eli.gov.pl/eli/DU/2026/688/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -244,7 +247,7 @@
       "url": "https://eli.gov.pl/eli/DU/2026/648/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -288,7 +291,7 @@
       "url": "https://eli.gov.pl/eli/DU/2026/559/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -299,7 +302,7 @@
       "url": "https://eli.gov.pl/eli/DU/2026/546/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Alkohol",
@@ -310,7 +313,7 @@
       "url": "https://eli.gov.pl/eli/DU/2026/545/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -336,7 +339,7 @@
       "url": "https://eli.gov.pl/eli/DU/2026/414/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -362,7 +365,7 @@
       "url": "https://eli.gov.pl/eli/DU/2026/412/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -440,7 +443,7 @@
       "url": "https://eli.gov.pl/eli/DU/2026/14/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Alkohol",
@@ -451,7 +454,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/1893/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -473,7 +476,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/1881/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -484,7 +487,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/1813/ogl",
       "kind": "act",
       "legal_status": "akt objęty tekstem jednolitym",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -517,7 +520,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/1415/ogl",
       "kind": "act",
       "legal_status": "akt objęty tekstem jednolitym",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Alkohol",
@@ -528,7 +531,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/1148/ogl",
       "kind": "act",
       "legal_status": "akt objęty tekstem jednolitym",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -539,7 +542,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/853/ogl",
       "kind": "act",
       "legal_status": "akt objęty tekstem jednolitym",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -550,7 +553,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/851/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -561,7 +564,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/822/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Tobacco",
@@ -572,7 +575,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/799/ogl",
       "kind": "act",
       "legal_status": "akt objęty tekstem jednolitym",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -583,7 +586,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/698/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Tobacco",
@@ -594,7 +597,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/427/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -605,7 +608,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/406/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -616,7 +619,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/404/ogl",
       "kind": "act",
       "legal_status": "akt objęty tekstem jednolitym",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -627,7 +630,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/408/ogl",
       "kind": "act",
       "legal_status": "akt objęty tekstem jednolitym",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -638,7 +641,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/386/ogl",
       "kind": "act",
       "legal_status": "akt objęty tekstem jednolitym",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -649,7 +652,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/340/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Alkohol",
@@ -660,7 +663,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/279/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -671,7 +674,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/239/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Alkohol",
@@ -682,7 +685,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/246/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -693,7 +696,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/222/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Alkohol",
@@ -704,7 +707,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/218/ogl",
       "kind": "act",
       "legal_status": "akt objęty tekstem jednolitym",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     },
     {
       "category": "Akcyza",
@@ -715,7 +718,7 @@
       "url": "https://eli.gov.pl/eli/DU/2025/126/ogl",
       "kind": "act",
       "legal_status": "wygaśnięcie aktu",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09"
     }
   ]
 }
