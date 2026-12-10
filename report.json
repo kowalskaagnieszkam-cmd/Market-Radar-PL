@@ -1,8 +1,27 @@
 {
-  "updated": "2026-12-10T08:10+00:00",
-  "errors": [
-    "ELI szczegóły https://eli.gov.pl/eli/DU/2026/898/ogl: Remote end closed connection without response"
-  ],
+  "updated": "2026-12-10T08:31:17+00:00",
+  "last_attempt_at": "2026-12-10T08:31:17+00:00",
+  "last_success_at": "2026-12-10T08:31:17+00:00",
+  "health": "ok",
+  "sources": {
+    "eli": {
+      "status": "ok",
+      "last_success_at": "2026-12-10T08:31:17+00:00",
+      "error_count": 0
+    },
+    "sejm_prints": {
+      "status": "ok",
+      "last_success_at": "2026-12-10T08:31:17+00:00",
+      "error_count": 0
+    },
+    "sejm_processes": {
+      "status": "ok",
+      "last_success_at": "2026-12-10T08:31:17+00:00",
+      "error_count": 0
+    }
+  },
+  "sejm_term": 10,
+  "errors": [],
   "items": [
     {
       "category": "Akcyza",
@@ -49,6 +68,22 @@
       "last_verified": "2026-12-10"
     },
     {
+      "category": "Napoje",
+      "date": "2026-11-05",
+      "title": "Poselski projekt ustawy o zmianie ustawy o gospodarce opakowaniami i odpadami opakowaniowymi oraz niektórych innych ustaw.",
+      "summary": "Projekt. Nie jest podstawą do stosowania nowych przepisów.",
+      "effective": "",
+      "url": "https://api.sejm.gov.pl/sejm/term10/prints/3310",
+      "kind": "project",
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-10",
+      "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/3310",
+      "process_status": "Według Sejmu: Skierowano do I czytania na posiedzeniu Sejmu",
+      "process_updated": "2026-11-04",
+      "process_eli": null,
+      "process_detail_verified": "2026-12-10"
+    },
+    {
       "category": "Akcyza",
       "date": "2026-10-23",
       "title": "Ustawa z dnia 18 września 2026 r. o zmianie ustawy o podatku akcyzowym",
@@ -82,6 +117,22 @@
       "last_verified": "2026-12-10"
     },
     {
+      "category": "Napoje",
+      "date": "2026-09-30",
+      "title": "Rządowy projekt ustawy o zmianie ustawy o zdrowiu publicznym.",
+      "summary": "Projekt. Nie jest podstawą do stosowania nowych przepisów.",
+      "effective": "",
+      "url": "https://api.sejm.gov.pl/sejm/term10/prints/3155",
+      "kind": "project",
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-10",
+      "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/3155",
+      "process_status": "Według Sejmu: Wniosek Prezydenta (weto)",
+      "process_updated": "2026-11-22",
+      "process_eli": null,
+      "process_detail_verified": "2026-12-10"
+    },
+    {
       "category": "Akcyza",
       "date": "2026-09-28",
       "title": "Rządowy projekt ustawy o zmianie ustawy o podatku akcyzowym oraz ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych.",
@@ -93,7 +144,7 @@
       "last_verified": "2026-12-10",
       "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/3136",
       "process_updated": "2026-11-25",
-      "process_status": "Opublikowano akt — sprawdź tekst",
+      "process_status": "Sejm wskazuje publikację. Datę wejścia w życie sprawdź w Dzienniku Ustaw.",
       "process_eli": "DU/2026/1540"
     },
     {
@@ -123,7 +174,7 @@
       "date": "2026-09-16",
       "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o ochronie zdrowia przed następstwami używania tytoniu i wyrobów tytoniowych",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "do weryfikacji",
+      "effective": "",
       "url": "https://eli.gov.pl/eli/DU/2026/1214/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
@@ -163,7 +214,7 @@
       "last_verified": "2026-12-10",
       "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/2839",
       "process_updated": "2026-10-26",
-      "process_status": "Opublikowano akt — sprawdź tekst",
+      "process_status": "Sejm wskazuje publikację. Datę wejścia w życie sprawdź w Dzienniku Ustaw.",
       "process_eli": "DU/2026/1398"
     },
     {
@@ -182,7 +233,7 @@
       "date": "2026-07-03",
       "title": "Obwieszczenie Ministra Finansów i Gospodarki z dnia 15 czerwca 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów w sprawie zezwoleń na wykonywanie działalności w zakresie podatku akcyzowego",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "do weryfikacji",
+      "effective": "",
       "url": "https://eli.gov.pl/eli/DU/2026/898/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
@@ -204,7 +255,7 @@
       "date": "2026-06-03",
       "title": "Obwieszczenie Ministra Finansów i Gospodarki z dnia 21 maja 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów w sprawie norm dopuszczalnych ubytków niektórych wyrobów akcyzowych",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "do weryfikacji",
+      "effective": "",
       "url": "https://eli.gov.pl/eli/DU/2026/728/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
@@ -226,7 +277,7 @@
       "date": "2026-05-26",
       "title": "Obwieszczenie Ministra Finansów i Gospodarki z dnia 21 maja 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów w sprawie szczegółowego zakresu danych, które powinny być zawarte w dokumentach związanych z rejestracją w zakresie podatku akcyzowego",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "do weryfikacji",
+      "effective": "",
       "url": "https://eli.gov.pl/eli/DU/2026/688/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
@@ -292,7 +343,7 @@
       "date": "2026-04-22",
       "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 kwietnia 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o zwrocie podatku akcyzowego zawartego w cenie oleju napędowego wykorzystywanego do produkcji rolnej",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "do weryfikacji",
+      "effective": "",
       "url": "https://eli.gov.pl/eli/DU/2026/546/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
@@ -303,7 +354,7 @@
       "date": "2026-04-22",
       "title": "Obwieszczenie Ministra Finansów i Gospodarki z dnia 15 kwietnia 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Finansów w sprawie środków skażających alkohol etylowy",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "do weryfikacji",
+      "effective": "",
       "url": "https://eli.gov.pl/eli/DU/2026/545/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
@@ -321,7 +372,7 @@
       "last_verified": "2026-12-10",
       "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/2457",
       "process_updated": "2026-06-10",
-      "process_status": "Uchwalono według danych Sejmu — sprawdź dalszy etap",
+      "process_status": "Bieżący etap sprawdź w przebiegu prac Sejmu.",
       "process_eli": null
     },
     {
@@ -338,6 +389,17 @@
     {
       "category": "Akcyza",
       "date": "2026-03-27",
+      "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 12 marca 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o podatku akcyzowym",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "",
+      "url": "https://eli.gov.pl/eli/DU/2026/412/ogl",
+      "kind": "act",
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "category": "Akcyza",
+      "date": "2026-03-27",
       "title": "Poselski projekt ustawy o zmianie ustawy o podatku akcyzowym oraz niektórych innych ustaw.",
       "summary": "Druk sejmowy. Aktualny etap i wynik procesu wymagają sprawdzenia.",
       "effective": "nie ustalono",
@@ -347,18 +409,18 @@
       "last_verified": "2026-12-10",
       "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/2396",
       "process_updated": "2026-05-29",
-      "process_status": "Etap wymaga weryfikacji",
+      "process_status": "Bieżący etap sprawdź w przebiegu prac Sejmu.",
       "process_eli": null
     },
     {
       "category": "Akcyza",
-      "date": "2026-03-27",
-      "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 12 marca 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o podatku akcyzowym",
-      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "do weryfikacji",
-      "url": "https://eli.gov.pl/eli/DU/2026/412/ogl",
-      "kind": "act",
-      "legal_status": "obowiązujący",
+      "date": "2026-03-26",
+      "title": "Sprawozdanie Komisji Finansów Publicznych o rządowym projekcie ustawy o zmianie ustawy o podatku akcyzowym.",
+      "summary": "Druk sejmowy. Aktualny etap i wynik procesu wymagają sprawdzenia.",
+      "effective": "nie ustalono",
+      "url": "https://api.sejm.gov.pl/sejm/term10/prints/2392",
+      "kind": "project",
+      "legal_status": "druk sejmowy",
       "last_verified": "2026-12-10"
     },
     {
@@ -373,19 +435,8 @@
       "last_verified": "2026-12-10",
       "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/2390",
       "process_updated": "2026-03-30",
-      "process_status": "Opublikowano akt — sprawdź tekst",
+      "process_status": "Sejm wskazuje publikację. Datę wejścia w życie sprawdź w Dzienniku Ustaw.",
       "process_eli": "DU/2026/414"
-    },
-    {
-      "category": "Akcyza",
-      "date": "2026-03-26",
-      "title": "Sprawozdanie Komisji Finansów Publicznych o rządowym projekcie ustawy o zmianie ustawy o podatku akcyzowym.",
-      "summary": "Druk sejmowy. Aktualny etap i wynik procesu wymagają sprawdzenia.",
-      "effective": "nie ustalono",
-      "url": "https://api.sejm.gov.pl/sejm/term10/prints/2392",
-      "kind": "project",
-      "legal_status": "druk sejmowy",
-      "last_verified": "2026-12-10"
     },
     {
       "category": "Tobacco",
@@ -398,9 +449,10 @@
       "legal_status": "druk sejmowy",
       "last_verified": "2026-12-10",
       "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/2362",
-      "process_updated": "2026-10-23",
-      "process_status": "Etap wymaga weryfikacji",
-      "process_eli": null
+      "process_updated": "2026-11-17",
+      "process_status": "Według Sejmu: I czytanie w komisjach",
+      "process_eli": null,
+      "process_detail_verified": "2026-12-10"
     },
     {
       "category": "Alkohol",
@@ -414,7 +466,7 @@
       "last_verified": "2026-12-10",
       "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/2358",
       "process_updated": "2026-05-12",
-      "process_status": "Etap wymaga weryfikacji",
+      "process_status": "Bieżący etap sprawdź w przebiegu prac Sejmu.",
       "process_eli": null
     },
     {
@@ -444,8 +496,19 @@
       "date": "2025-12-31",
       "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 grudnia 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o wyrobie alkoholu etylowego oraz wytwarzaniu wyrobów tytoniowych",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "do weryfikacji",
+      "effective": "",
       "url": "https://eli.gov.pl/eli/DU/2025/1893/ogl",
+      "kind": "act",
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "category": "Akcyza",
+      "date": "2025-12-30",
+      "title": "Ustawa z dnia 4 grudnia 2025 r. o zmianie ustawy o dokumentach publicznych oraz ustawy o podatku akcyzowym",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "2025-12-31",
+      "url": "https://eli.gov.pl/eli/DU/2025/1881/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
       "last_verified": "2026-12-10"
@@ -459,17 +522,6 @@
       "url": "https://eli.gov.pl/eli/DU/2025/1875/ogl",
       "kind": "act",
       "legal_status": "akt jednorazowy",
-      "last_verified": "2026-12-10"
-    },
-    {
-      "category": "Akcyza",
-      "date": "2025-12-30",
-      "title": "Ustawa z dnia 4 grudnia 2025 r. o zmianie ustawy o dokumentach publicznych oraz ustawy o podatku akcyzowym",
-      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "2025-12-31",
-      "url": "https://eli.gov.pl/eli/DU/2025/1881/ogl",
-      "kind": "act",
-      "legal_status": "obowiązujący",
       "last_verified": "2026-12-10"
     },
     {
@@ -506,6 +558,68 @@
       "last_verified": "2026-12-02"
     },
     {
+      "category": "Alkohol",
+      "date": "2025-11-21",
+      "title": "Poselski projekt ustawy o zmianie ustawy o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi oraz ustawy o radiofonii i telewizji.",
+      "summary": "Projekt. Nie jest podstawą do stosowania nowych przepisów.",
+      "effective": "",
+      "url": "https://api.sejm.gov.pl/sejm/term10/prints/2010",
+      "kind": "project",
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-10",
+      "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/2010",
+      "process_status": "Sejm odnotował podpis. Potwierdź w Kancelarii Prezydenta lub Dzienniku Ustaw.",
+      "process_updated": "2026-12-07",
+      "process_eli": null,
+      "process_detail_verified": "2026-12-10"
+    },
+    {
+      "category": "Alkohol",
+      "date": "2025-11-21",
+      "title": "Poselski projekt ustawy o zmianie ustawy o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi oraz ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych.",
+      "summary": "Projekt. Nie jest podstawą do stosowania nowych przepisów.",
+      "effective": "",
+      "url": "https://api.sejm.gov.pl/sejm/term10/prints/2007",
+      "kind": "project",
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-10",
+      "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/2007",
+      "process_status": "Sejm odnotował podpis. Potwierdź w Kancelarii Prezydenta lub Dzienniku Ustaw.",
+      "process_updated": "2026-12-07",
+      "process_eli": null,
+      "process_detail_verified": "2026-12-10"
+    },
+    {
+      "category": "Akcyza",
+      "date": "2025-11-19",
+      "title": "Rządowy projekt ustawy o zmianie ustawy o dokumentach publicznych oraz ustawy o podatku akcyzowym",
+      "summary": "Projekt. Nie jest podstawą do stosowania nowych przepisów.",
+      "effective": "",
+      "url": "https://api.sejm.gov.pl/sejm/term10/prints/1996",
+      "kind": "project",
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-10",
+      "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/1996",
+      "process_status": "Sejm wskazuje publikację. Datę wejścia w życie sprawdź w Dzienniku Ustaw.",
+      "process_updated": "2026-01-02",
+      "process_eli": "DU/2025/1881"
+    },
+    {
+      "category": "Akcyza",
+      "date": "2025-11-04",
+      "title": "Rządowy projekt ustawy o zmianie ustawy o podatku akcyzowym",
+      "summary": "Projekt. Nie jest podstawą do stosowania nowych przepisów.",
+      "effective": "",
+      "url": "https://api.sejm.gov.pl/sejm/term10/prints/1930",
+      "kind": "project",
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-10",
+      "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/1930",
+      "process_status": "Sejm wskazuje publikację. Datę wejścia w życie sprawdź w Dzienniku Ustaw.",
+      "process_updated": "2026-01-02",
+      "process_eli": "DU/2025/1813"
+    },
+    {
       "category": "Akcyza",
       "date": "2025-10-20",
       "title": "Ustawa z dnia 12 września 2025 r. o zmianie ustawy o zwrocie podatku akcyzowego zawartego w cenie oleju napędowego wykorzystywanego do produkcji rolnej",
@@ -517,6 +631,21 @@
       "last_verified": "2026-12-10"
     },
     {
+      "category": "Akcyza",
+      "date": "2025-10-14",
+      "title": "Rządowy projekt ustawy o zmianie ustawy o podatku akcyzowym",
+      "summary": "Projekt. Nie jest podstawą do stosowania nowych przepisów.",
+      "effective": "",
+      "url": "https://api.sejm.gov.pl/sejm/term10/prints/1825",
+      "kind": "project",
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-10",
+      "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/1825",
+      "process_status": "Bieżący etap sprawdź w przebiegu prac Sejmu.",
+      "process_updated": "2026-01-08",
+      "process_eli": null
+    },
+    {
       "category": "Alkohol",
       "date": "2025-08-20",
       "title": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 18 sierpnia 2025 r. zmieniające rozporządzenie w sprawie środków skażających alkohol etylowy",
@@ -526,6 +655,25 @@
       "kind": "act",
       "legal_status": "akt objęty tekstem jednolitym",
       "last_verified": "2026-12-10"
+    },
+    {
+      "category": "Napoje",
+      "date": "2025-07-24",
+      "title": "Obwieszczenie Ministra Klimatu i Środowiska z dnia 17 lipca 2025 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Klimatu i Środowiska w sprawie stawek opłat produktowych dla poszczególnych rodzajów opakowań",
+      "summary": "Opłata produktowa za niedobór zbiórki opakowań po napojach, nie kaucja dla klienta. Stawki z załącznika, tabela 3; przed zastosowaniem sprawdź ewentualne późniejsze zmiany.",
+      "effective": "",
+      "url": "https://eli.gov.pl/eli/DU/2025/988/ogl",
+      "kind": "act",
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-10",
+      "milestones": [
+        {
+          "date": "2027-01-01",
+          "title": "Zmiana stawki opłaty za niedobór zbiórki opakowań po napojach",
+          "summary": "Według opublikowanej tabeli: 1 → 5 zł/kg dla objętych plastikowych butelek jednorazowych do 3 l i metalowych puszek do 1 l; 0,05 → 0,25 zł/kg dla objętych szklanych butelek wielokrotnego użytku do 1,5 l. To nie zmiana kaucji.",
+          "url": "https://eli.gov.pl/api/acts/DU/2025/988/text/I/D20250988.pdf#page=3"
+        }
+      ]
     },
     {
       "category": "Akcyza",
@@ -596,6 +744,17 @@
     {
       "category": "Akcyza",
       "date": "2025-03-28",
+      "title": "Rozporządzenie Ministra Finansów z dnia 21 marca 2025 r. zmieniające rozporządzenie w sprawie zezwoleń na wykonywanie działalności w zakresie podatku akcyzowego",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "2025-04-01",
+      "url": "https://eli.gov.pl/eli/DU/2025/408/ogl",
+      "kind": "act",
+      "legal_status": "akt objęty tekstem jednolitym",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "category": "Akcyza",
+      "date": "2025-03-28",
       "title": "Rozporządzenie Ministra Finansów z dnia 26 marca 2025 r. zmieniające rozporządzenie w sprawie oznaczania wyrobów akcyzowych znakami akcyzy",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "2025-04-01",
@@ -611,17 +770,6 @@
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "2025-04-01",
       "url": "https://eli.gov.pl/eli/DU/2025/404/ogl",
-      "kind": "act",
-      "legal_status": "akt objęty tekstem jednolitym",
-      "last_verified": "2026-12-10"
-    },
-    {
-      "category": "Akcyza",
-      "date": "2025-03-28",
-      "title": "Rozporządzenie Ministra Finansów z dnia 21 marca 2025 r. zmieniające rozporządzenie w sprawie zezwoleń na wykonywanie działalności w zakresie podatku akcyzowego",
-      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "2025-04-01",
-      "url": "https://eli.gov.pl/eli/DU/2025/408/ogl",
       "kind": "act",
       "legal_status": "akt objęty tekstem jednolitym",
       "last_verified": "2026-12-10"
@@ -653,8 +801,19 @@
       "date": "2025-03-07",
       "title": "Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 28 lutego 2025 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rolnictwa i Rozwoju Wsi w sprawie środków dopuszczonych do skażania alkoholu etylowego",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "do weryfikacji",
+      "effective": "",
       "url": "https://eli.gov.pl/eli/DU/2025/279/ogl",
+      "kind": "act",
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "category": "Alkohol",
+      "date": "2025-02-27",
+      "title": "Obwieszczenie Ministra Sprawiedliwości z dnia 19 lutego 2025 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Sprawiedliwości w sprawie badań funkcjonariuszy Służby Więziennej na zawartość w organizmie alkoholu lub obecność podobnie działającego środka",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "",
+      "url": "https://eli.gov.pl/eli/DU/2025/246/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
       "last_verified": "2026-12-10"
@@ -666,17 +825,6 @@
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "2025-03-01",
       "url": "https://eli.gov.pl/eli/DU/2025/239/ogl",
-      "kind": "act",
-      "legal_status": "obowiązujący",
-      "last_verified": "2026-12-10"
-    },
-    {
-      "category": "Alkohol",
-      "date": "2025-02-27",
-      "title": "Obwieszczenie Ministra Sprawiedliwości z dnia 19 lutego 2025 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Sprawiedliwości w sprawie badań funkcjonariuszy Służby Więziennej na zawartość w organizmie alkoholu lub obecność podobnie działającego środka",
-      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "do weryfikacji",
-      "url": "https://eli.gov.pl/eli/DU/2025/246/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
       "last_verified": "2026-12-10"
@@ -708,7 +856,7 @@
       "date": "2025-01-30",
       "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 23 grudnia 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o podatku akcyzowym",
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
-      "effective": "do weryfikacji",
+      "effective": "",
       "url": "https://eli.gov.pl/eli/DU/2025/126/ogl",
       "kind": "act",
       "legal_status": "wygaśnięcie aktu",
