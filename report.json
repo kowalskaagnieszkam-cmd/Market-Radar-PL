@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-10T01:53+00:00",
-  "errors": [],
+  "updated": "2026-12-10T05:00+00:00",
+  "errors": [
+    "ELI 2025: Remote end closed connection without response",
+    "ELI szczegóły https://eli.gov.pl/eli/DU/2026/1398/ogl: Remote end closed connection without response",
+    "ELI szczegóły https://eli.gov.pl/eli/DU/2026/1616/ogl: Remote end closed connection without response",
+    "ELI szczegóły https://eli.gov.pl/eli/DU/2026/1214/ogl: Remote end closed connection without response",
+    "Sejm: Remote end closed connection without response",
+    "Sejm procesy: name 'term' is not defined"
+  ],
   "items": [
     {
       "category": "Akcyza",
