@@ -1,12 +1,7 @@
 {
-  "updated": "2026-12-10T05:00+00:00",
+  "updated": "2026-12-10T08:10+00:00",
   "errors": [
-    "ELI 2025: Remote end closed connection without response",
-    "ELI szczegóły https://eli.gov.pl/eli/DU/2026/1398/ogl: Remote end closed connection without response",
-    "ELI szczegóły https://eli.gov.pl/eli/DU/2026/1616/ogl: Remote end closed connection without response",
-    "ELI szczegóły https://eli.gov.pl/eli/DU/2026/1214/ogl: Remote end closed connection without response",
-    "Sejm: Remote end closed connection without response",
-    "Sejm procesy: name 'term' is not defined"
+    "ELI szczegóły https://eli.gov.pl/eli/DU/2026/898/ogl: Remote end closed connection without response"
   ],
   "items": [
     {
