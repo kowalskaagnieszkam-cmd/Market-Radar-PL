@@ -113,37 +113,43 @@ def get_eli(path, valid, fetch):
 
 
 def collect_eli(items, today, fetch, warn):
-    jobs = []
+    jobs = {}
     for year in (today.year, today.year - 1):
         try:
             index = get_eli(f"/acts/DU/{year}", lambda v: isinstance(v, dict) and
                             has_titles(v.get("items"), "pos") and v.get("count") == len(v["items"]), fetch)
-            jobs.extend((year, x) for x in index["items"]
-                        if (year, int(x["pos"])) in TRACKED_ACTS or relevant(x["title"]))
+            for row in index["items"]:
+                id_ = (year, int(row["pos"]))
+                if id_ in TRACKED_ACTS or relevant(row["title"]):
+                    jobs[id_] = row
         except SourceError as error:
             warn("eli", str(error))
 
+    # Explicitly watched acts are checked even after a year rollover or a failed index.
+    for id_ in sorted(TRACKED_ACTS):
+        jobs.setdefault(id_, {})
+
     def resolve(job):
-        year, row = job
-        pos = int(row["pos"])
+        (year, pos), row = job
         address = f"WDU{year}{pos:07d}"
         url = f"https://eli.gov.pl/eli/DU/{year}/{pos}/ogl"
         try:
             detail = get_eli(f"/acts/DU/{year}/{pos}", lambda v: isinstance(v, dict)
-                             and v.get("address") == address and isinstance(v.get("title"), str), fetch)
+                             and v.get("address") == address and isinstance(v.get("title"), str)
+                             and bool(v["title"].strip()), fetch)
         except SourceError as error:
             return url, row, None, str(error), (year, pos)
         return url, row, detail, "", (year, pos)
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-        for url, row, detail, error, id_ in pool.map(resolve, jobs):
+        for url, row, detail, error, id_ in pool.map(resolve, jobs.items()):
             if error:
                 warn("eli", error)
-                if url in items:
+                if url in items or not row:
                     continue
             fields = detail or {}
             items[url] = {
-                "category": "Napoje" if id_ in TRACKED_ACTS else category(row["title"]),
+                "category": "Napoje" if id_ in TRACKED_ACTS else category(fields.get("title") or row["title"]),
                 "date": date_only(fields.get("promulgation") or row.get("promulgation")),
                 "title": fields.get("title") or row["title"],
                 "summary": ("Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu."

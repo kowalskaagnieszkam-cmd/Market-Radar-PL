@@ -97,6 +97,47 @@ class ReportTests(unittest.TestCase):
         self.assertEqual(reference["effective"], "")
 
 
+class RolloverTests(unittest.TestCase):
+    JANUARY = dt.datetime(2026, 12, 31, 23, 30, tzinfo=dt.timezone.utc)
+    FEE = "https://eli.gov.pl/eli/DU/2025/988/ogl"
+    FEE_PATH = "/acts/DU/2025/988"
+
+    def january_api(self, checked, fail_detail=False):
+        def fetch(urls, valid):
+            url = urls[0]
+            checked.append(url)
+            if url.endswith("/acts/DU/2027"):
+                row = {"count": 0, "items": []}
+                self.assertTrue(valid(row))
+                return row
+            if fail_detail and url.endswith(self.FEE_PATH):
+                raise m.SourceError("HTTP 503")
+            return api(urls, valid)
+        return fetch
+
+    def test_january_fetches_pinned_act_without_loading_its_archived_index(self):
+        checked = []
+        report = m.build_report({"items": []}, self.january_api(checked), self.JANUARY)
+        fee = next(x for x in report["items"] if x["url"] == self.FEE)
+        self.assertEqual(fee["last_verified"], "2027-01-01")
+        self.assertEqual(fee["milestones"][0]["date"], "2027-01-01")
+        self.assertEqual(sum(u.endswith(self.FEE_PATH) for u in checked), 1)
+        self.assertFalse(any(u.endswith("/acts/DU/2025") for u in checked))
+        self.assertEqual(report["health"], "ok")
+
+    def test_january_pinned_act_failure_keeps_old_verification_and_marks_eli_incomplete(self):
+        old = m.build_report({"items": []}, api, NOW)
+        checked = []
+        report = m.build_report(old, self.january_api(checked, fail_detail=True), self.JANUARY)
+        fee = next(x for x in report["items"] if x["url"] == self.FEE)
+        self.assertEqual(fee["last_verified"], "2026-12-10")
+        self.assertEqual(report["sources"]["eli"]["status"], "incomplete")
+        self.assertEqual(report["sources"]["sejm_processes"]["status"], "ok")
+        self.assertEqual(report["last_success_at"], old["last_success_at"])
+        self.assertNotEqual(report["last_attempt_at"], old["last_attempt_at"])
+        self.assertIn("HTTP 503", report["errors"][0])
+
+
 class FetchTests(unittest.TestCase):
     class Response(io.BytesIO):
         status = 200
