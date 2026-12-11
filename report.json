@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-11T08:01+00:00",
+  "updated": "2026-12-11T10:52+00:00",
   "errors": [],
   "items": [
+    {
+      "category": "Akcyza",
+      "date": "2026-12-10",
+      "title": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 grudnia 2026 r. w sprawie wzoru deklaracji uproszczonej w sprawie podatku akcyzowego od nabycia wewnątrzwspólnotowego wyrobów akcyzowych objętych stawką podatku akcyzowego inną niż stawka zerowa",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "2027-02-08",
+      "url": "https://eli.gov.pl/eli/DU/2026/1658/ogl",
+      "kind": "act",
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-11"
+    },
     {
       "category": "Akcyza",
       "date": "2026-12-04",
