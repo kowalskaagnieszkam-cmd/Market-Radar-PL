@@ -3,24 +3,41 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '17 */3 * * *'
+  pull_request:
+    paths: ['monitor.py', 'test_monitor.py', 'app.js', '.github/workflows/monitor.yml']
   push:
     branches: [main]
-    paths: ['monitor.py', '.github/workflows/monitor.yml']
-concurrency:
-  group: market-radar-monitor
-  cancel-in-progress: false
+    paths: ['monitor.py', 'test_monitor.py', '.github/workflows/monitor.yml']
 permissions:
-  contents: write
+  contents: read
 jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest -v
+      - run: node --check app.js
   monitor:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: test
+    concurrency:
+      group: market-radar-monitor
+      cancel-in-progress: false
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m py_compile monitor.py
+      - run: python -m unittest -v
       - run: python monitor.py
       - run: python -m json.tool report.json > /dev/null
       - run: |
@@ -30,3 +47,12 @@ jobs:
           git diff --cached --quiet || git commit -m "Update market report"
           git pull --rebase origin main
           git push
+      - name: Indicate incomplete collection after publishing fallback data
+        run: |
+          python - <<'PY'
+          import json, sys
+          with open('report.json', encoding='utf-8') as report:
+              data = json.load(report)
+          if data['health'] != 'ok':
+              sys.exit('Incomplete source refresh; verified entries retained, see report.json for source health.')
+          PY
