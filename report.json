@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-13T19:25+00:00",
-  "errors": [],
+  "updated": "2026-12-13T22:23+00:00",
+  "errors": [
+    "Sejm procesy: The read operation timed out"
+  ],
   "items": [
     {
       "category": "Akcyza",
@@ -353,11 +355,7 @@
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/2396",
       "kind": "project",
       "legal_status": "druk sejmowy",
-      "last_verified": "2026-12-13",
-      "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/2396",
-      "process_updated": "2026-05-29",
-      "process_status": "Etap wymaga weryfikacji",
-      "process_eli": null
+      "last_verified": "2026-12-13"
     },
     {
       "category": "Akcyza",
@@ -379,11 +377,7 @@
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/2390",
       "kind": "project",
       "legal_status": "druk sejmowy",
-      "last_verified": "2026-12-13",
-      "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/2390",
-      "process_updated": "2026-03-30",
-      "process_status": "Opublikowano akt — sprawdź tekst",
-      "process_eli": "DU/2026/414"
+      "last_verified": "2026-12-13"
     },
     {
       "category": "Akcyza",
@@ -420,11 +414,7 @@
       "url": "https://api.sejm.gov.pl/sejm/term10/prints/2358",
       "kind": "project",
       "legal_status": "druk sejmowy",
-      "last_verified": "2026-12-13",
-      "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/2358",
-      "process_updated": "2026-05-12",
-      "process_status": "Etap wymaga weryfikacji",
-      "process_eli": null
+      "last_verified": "2026-12-13"
     },
     {
       "category": "Akcyza",
