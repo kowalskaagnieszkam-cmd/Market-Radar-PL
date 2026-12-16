@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:00+00:00",
+  "updated": "2026-12-16T13:07+00:00",
   "errors": [],
   "items": [
     {
@@ -9,6 +9,17 @@
       "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
       "effective": "2027-01-01",
       "url": "https://eli.gov.pl/eli/DU/2026/1684/ogl",
+      "kind": "act",
+      "legal_status": "obowiązujący",
+      "last_verified": "2026-12-16"
+    },
+    {
+      "category": "Alkohol",
+      "date": "2026-12-15",
+      "title": "Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi oraz ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "2027-06-01",
+      "url": "https://eli.gov.pl/eli/DU/2026/1703/ogl",
       "kind": "act",
       "legal_status": "obowiązujący",
       "last_verified": "2026-12-16"
