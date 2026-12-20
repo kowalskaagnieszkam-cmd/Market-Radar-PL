@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-20T01:05+00:00",
-  "errors": [],
+  "updated": "2026-12-20T03:51+00:00",
+  "errors": [
+    "ELI 2025: HTTP Error 404: Not Found"
+  ],
   "items": [
     {
       "category": "Akcyza",
