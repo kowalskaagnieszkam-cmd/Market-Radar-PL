@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-24T21:48+00:00",
-  "errors": [],
+  "updated": "2026-12-25T01:18+00:00",
+  "errors": [
+    "ELI 2025: <urlopen error timed out>",
+    "ELI 2026: <urlopen error timed out>",
+    "Sejm: <urlopen error timed out>",
+    "Sejm procesy: name 'term' is not defined"
+  ],
   "items": [
     {
       "category": "Akcyza",
