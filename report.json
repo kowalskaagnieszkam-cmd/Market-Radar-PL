@@ -1,9 +1,6 @@
 {
-  "updated": "2026-12-26T03:56+00:00",
-  "errors": [
-    "Sejm: The read operation timed out",
-    "Sejm procesy: name 'term' is not defined"
-  ],
+  "updated": "2026-12-26T07:08+00:00",
+  "errors": [],
   "items": [
     {
       "category": "Akcyza",
