@@ -1,7 +1,22 @@
 {
-  "updated": "2026-12-31T09:57+00:00",
+  "updated": "2026-12-31T13:05+00:00",
   "errors": [],
   "items": [
+    {
+      "category": "Tobacco",
+      "date": "2026-12-31",
+      "title": "Rządowy projekt ustawy o zmianie ustawy o ochronie zdrowia przed następstwami używania tytoniu i wyrobów tytoniowych oraz niektórych innych ustaw.",
+      "summary": "Druk sejmowy. Aktualny etap i wynik procesu wymagają sprawdzenia.",
+      "effective": "nie ustalono",
+      "url": "https://api.sejm.gov.pl/sejm/term10/prints/3531",
+      "kind": "project",
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-31",
+      "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/3531",
+      "process_updated": "2026-12-31",
+      "process_status": "Etap wymaga weryfikacji",
+      "process_eli": null
+    },
     {
       "category": "Akcyza",
       "date": "2026-12-30",
@@ -755,21 +770,6 @@
       "kind": "act",
       "legal_status": "wygaśnięcie aktu",
       "last_verified": "2026-12-31"
-    },
-    {
-      "category": "Tobacco",
-      "date": "",
-      "title": "Rządowy projekt ustawy o zmianie ustawy o ochronie zdrowia przed następstwami używania tytoniu i wyrobów tytoniowych oraz niektórych innych ustaw.",
-      "summary": "Druk sejmowy. Aktualny etap i wynik procesu wymagają sprawdzenia.",
-      "effective": "nie ustalono",
-      "url": "https://api.sejm.gov.pl/sejm/term10/prints/3531",
-      "kind": "project",
-      "legal_status": "druk sejmowy",
-      "last_verified": "2026-12-31",
-      "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/3531",
-      "process_updated": "2026-12-31",
-      "process_status": "Etap wymaga weryfikacji",
-      "process_eli": null
     }
   ]
 }
