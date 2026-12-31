@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-31T07:23+00:00",
+  "updated": "2026-12-31T09:57+00:00",
   "errors": [],
   "items": [
+    {
+      "category": "Akcyza",
+      "date": "2026-12-30",
+      "title": "Rozporządzenie Rady Ministrów z dnia 22 grudnia 2026 r. w sprawie stawki zwrotu podatku akcyzowego zawartego w cenie oleju napędowego wykorzystywanego do produkcji rolnej na 1 litr oleju w 2027 r.",
+      "summary": "Akt opublikowany. Przepisy przejściowe wymagają analizy tekstu.",
+      "effective": "2026-12-31",
+      "url": "https://eli.gov.pl/eli/DU/2026/1810/ogl",
+      "kind": "act",
+      "legal_status": "akt jednorazowy",
+      "last_verified": "2026-12-31"
+    },
     {
       "category": "Akcyza",
       "date": "2026-12-15",
@@ -744,6 +755,21 @@
       "kind": "act",
       "legal_status": "wygaśnięcie aktu",
       "last_verified": "2026-12-31"
+    },
+    {
+      "category": "Tobacco",
+      "date": "",
+      "title": "Rządowy projekt ustawy o zmianie ustawy o ochronie zdrowia przed następstwami używania tytoniu i wyrobów tytoniowych oraz niektórych innych ustaw.",
+      "summary": "Druk sejmowy. Aktualny etap i wynik procesu wymagają sprawdzenia.",
+      "effective": "nie ustalono",
+      "url": "https://api.sejm.gov.pl/sejm/term10/prints/3531",
+      "kind": "project",
+      "legal_status": "druk sejmowy",
+      "last_verified": "2026-12-31",
+      "process_url": "https://api.sejm.gov.pl/sejm/term10/processes/3531",
+      "process_updated": "2026-12-31",
+      "process_status": "Etap wymaga weryfikacji",
+      "process_eli": null
     }
   ]
 }
