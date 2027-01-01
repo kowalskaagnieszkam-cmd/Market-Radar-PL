@@ -1,6 +1,11 @@
 {
-  "updated": "2027-01-01T11:04+00:00",
-  "errors": [],
+  "updated": "2027-01-01T19:55+00:00",
+  "errors": [
+    "ELI 2026: <urlopen error timed out>",
+    "ELI 2027: <urlopen error timed out>",
+    "Sejm: <urlopen error timed out>",
+    "Sejm procesy: name 'term' is not defined"
+  ],
   "items": [
     {
       "category": "Tobacco",
