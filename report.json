@@ -1,6 +1,9 @@
 {
-  "updated": "2027-01-02T01:59+00:00",
-  "errors": [],
+  "updated": "2027-01-02T10:23+00:00",
+  "errors": [
+    "Sejm: HTTP Error 503: Service Unavailable",
+    "Sejm procesy: name 'term' is not defined"
+  ],
   "items": [
     {
       "category": "Tobacco",
